@@ -1,1 +1,3 @@
-Welcome to the NirKProject wiki!
+if I use interface שמג I implement this is by using Player class...
+How does it work when I have collection of this interface? and they call the "getBestScore" function? the player will be available?
+
